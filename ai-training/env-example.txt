@@ -1,0 +1,8 @@
+# Copiază acest fișier și redenumește-l în .env
+# Apoi înlocuiește cu API key-ul tău de la OpenAI
+
+# OpenAI API Key
+# Obține-l de pe: https://platform.openai.com/api-keys
+OPENAI_API_KEY=sk-your-api-key-here
+
+

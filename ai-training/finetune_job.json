@@ -1,0 +1,8 @@
+{
+  "jobId": "ftjob-z1GnpxTKp49G3odgPUwKGscW",
+  "fileId": "file-Eitj9juHZj1pZVuSNMqwrq",
+  "model": "gpt-4o-mini-2024-07-18",
+  "examples": 1477,
+  "startedAt": "2026-03-25T00:36:08.115Z",
+  "status": "validating_files"
+}

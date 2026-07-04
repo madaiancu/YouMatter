@@ -1,0 +1,17 @@
+{
+  "name": "youmatter-ai-training",
+  "version": "1.0.0",
+  "description": "Dataset și scripturi pentru fine-tuning modelul YouMatter",
+  "type": "module",
+  "scripts": {
+    "prepare": "node prepare_dataset.js",
+    "finetune": "node finetune.js",
+    "status": "node check_status.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "openai": "^4.20.0"
+  }
+}
+
+

@@ -1,0 +1,41 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Secrets — nu urca niciodată
+.env
+.env.*
+!.env.example
+backend/.env
+ai-training/.env
+
+# Modele BERT — prea mari pentru Git (~10 GB); păstrează local / în arhiva de predare
+bullying-detection/models_bert/**/checkpoints/
+bullying-detection/models_bert/**/*.safetensors
+bullying-detection/models_bert/**/*.pt
+bullying-detection/models_bert/**/*.pth
+bullying-detection/models_bert/**/optimizer.pt
+bullying-detection/models_bert/**/scheduler.pt
+bullying-detection/models_bert/**/rng_state.pth
+bullying-detection/models_bert/**/training_args.bin
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

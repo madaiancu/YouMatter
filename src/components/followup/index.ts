@@ -1,0 +1,1 @@
+export { FollowUpMessage } from './FollowUpMessage';

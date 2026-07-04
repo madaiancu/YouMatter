@@ -1,0 +1,9 @@
+# Bullying Detection — OCR + scripturi date
+# Modelul BERT la rulare: requirements-bert.txt
+
+numpy==1.24.3
+scipy==1.11.4
+pandas==2.0.3
+
+pytesseract==0.3.10
+Pillow==10.1.0
